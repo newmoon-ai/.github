@@ -17,8 +17,8 @@ We believe data is the bottleneck of AI. It comes from many sources with no shar
 
 | Date | Release | Details |
 | --- | --- | --- |
-| `2026-12-30` | **[LOOM](https://github.com/newmoon-ai/loom)** | Open-sourced the general verifiable-environment data system (MIT), 10 coding task pipelines, and datasets on [Hugging Face](https://huggingface.co/datasets/newmoon-ai/loom) & [ModelScope](https://www.modelscope.cn/datasets/newmoonai/loom).<br>开源面向可验证环境的通用编程任务数据系统（MIT）、10 条任务管线适配器及首批开源数据。 |
-| `2026-12-30` | **[Repo2Env](https://github.com/newmoon-ai/repo2env)** | Open-sourced the offline superset Docker builder (MIT) across 9 ecosystems and 1,000 paired 24-month environments on [Hugging Face](https://huggingface.co/datasets/newmoon-ai/repo2env) & [ModelScope](https://www.modelscope.cn/datasets/newmoonai/repo2env).<br>开源覆盖 9 大语言生态的超级 Docker 构建框架（MIT）及千仓 24 个月配对实验环境。 |
+| `2026-12-30` | **[LOOM](https://github.com/newmoon-ai/loom)** | Open-sourced the general verifiable-environment data system (MIT), 10 coding task pipelines, and datasets on [Hugging Face](https://huggingface.co/datasets/newmoon-ai/loom) & [ModelScope](https://www.modelscope.cn/datasets/newmoonai/loom-data).<br>开源面向可验证环境的通用编程任务数据系统（MIT）、10 条任务管线适配器及首批开源数据。 |
+| `2026-12-30` | **[Repo2Env](https://github.com/newmoon-ai/repo2env)** | Open-sourced the offline superset Docker builder (MIT) across 9 ecosystems and 1,000 paired 24-month environments on [Hugging Face](https://huggingface.co/datasets/newmoon-ai/repo2env) & [ModelScope](https://www.modelscope.cn/datasets/newmoonai/repo2env-1k).<br>开源覆盖 9 大语言生态的超级 Docker 构建框架（MIT）及千仓 24 个月配对实验环境。 |
 | `2026-12-30` | **[Code as a World](https://newmoonai.org/engineering/code-as-a-world/)** | Published our first engineering note on turning software into verifiable environments.<br>发布首篇工程博客，阐述把软件建成可验证环境与统一数据标准的思路。 |
 | `Next` | **Papers & Scale-up** | LOOM & Repo2Env technical reports (arXiv coming soon) and ongoing expansion of multi-language environments and high-difficulty coding tasks.<br>即将公开 LOOM 与 Repo2Env 技术报告（arXiv），持续扩展多语言仓库环境与高难度编程任务规模。 |
 
@@ -29,7 +29,7 @@ We believe data is the bottleneck of AI. It comes from many sources with no shar
 <p>
   <a href="https://github.com/newmoon-ai/loom"><img src="https://img.shields.io/github/stars/newmoon-ai/loom?style=flat&logo=github&color=343E87&labelColor=191F3B&label=newmoon-ai%2Floom" alt="LOOM GitHub stars"></a>
   <a href="https://huggingface.co/datasets/newmoon-ai/loom"><img src="https://img.shields.io/badge/Hugging%20Face-newmoon--ai%2Floom-343E87?style=flat&logo=huggingface&labelColor=191F3B" alt="LOOM Hugging Face dataset"></a>
-  <a href="https://www.modelscope.cn/datasets/newmoonai/loom"><img src="https://img.shields.io/badge/ModelScope-newmoonai%2Floom-343E87?style=flat&labelColor=191F3B" alt="LOOM ModelScope dataset"></a>
+  <a href="https://www.modelscope.cn/datasets/newmoonai/loom-data"><img src="https://img.shields.io/badge/ModelScope-newmoonai%2Floom--data-343E87?style=flat&labelColor=191F3B" alt="LOOM ModelScope dataset"></a>
   <a href="https://github.com/newmoon-ai/loom/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-505C75?style=flat&labelColor=191F3B" alt="MIT license"></a>
 </p>
 
@@ -44,7 +44,7 @@ While building multiple Agent data pipelines, we found that most workflows are h
   </picture>
 </a>
 
-<p align="center"><sub><a href="https://github.com/newmoon-ai/loom">Repository (English)</a> &nbsp;|&nbsp; <a href="https://github.com/newmoon-ai/loom/blob/main/README.zh-CN.md">中文文档与架构图</a> &nbsp;|&nbsp; <a href="https://huggingface.co/datasets/newmoon-ai/loom">Hugging Face</a> &nbsp;|&nbsp; <a href="https://www.modelscope.cn/datasets/newmoonai/loom">ModelScope</a></sub></p>
+<p align="center"><sub><a href="https://github.com/newmoon-ai/loom">Repository (English)</a> &nbsp;|&nbsp; <a href="https://github.com/newmoon-ai/loom/blob/main/README.zh-CN.md">中文文档与架构图</a> &nbsp;|&nbsp; <a href="https://huggingface.co/datasets/newmoon-ai/loom">Hugging Face</a> &nbsp;|&nbsp; <a href="https://www.modelscope.cn/datasets/newmoonai/loom-data">ModelScope</a></sub></p>
 
 ---
 
@@ -53,7 +53,7 @@ While building multiple Agent data pipelines, we found that most workflows are h
 <p>
   <a href="https://github.com/newmoon-ai/repo2env"><img src="https://img.shields.io/github/stars/newmoon-ai/repo2env?style=flat&logo=github&color=343E87&labelColor=191F3B&label=newmoon-ai%2Frepo2env" alt="Repo2Env GitHub stars"></a>
   <a href="https://huggingface.co/datasets/newmoon-ai/repo2env"><img src="https://img.shields.io/badge/Hugging%20Face-newmoon--ai%2Frepo2env-343E87?style=flat&logo=huggingface&labelColor=191F3B" alt="Repo2Env Hugging Face dataset"></a>
-  <a href="https://www.modelscope.cn/datasets/newmoonai/repo2env"><img src="https://img.shields.io/badge/ModelScope-newmoonai%2Frepo2env-343E87?style=flat&labelColor=191F3B" alt="Repo2Env ModelScope dataset"></a>
+  <a href="https://www.modelscope.cn/datasets/newmoonai/repo2env-1k"><img src="https://img.shields.io/badge/ModelScope-newmoonai%2Frepo2env--1k-343E87?style=flat&labelColor=191F3B" alt="Repo2Env ModelScope dataset"></a>
   <a href="https://github.com/newmoon-ai/repo2env/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-505C75?style=flat&labelColor=191F3B" alt="MIT license"></a>
 </p>
 
@@ -68,7 +68,7 @@ Git 能找回历史代码，却没有保存当时能跑通构建和测试的工�
   </picture>
 </a>
 
-<p align="center"><sub><a href="https://github.com/newmoon-ai/repo2env">Repository (English)</a> &nbsp;|&nbsp; <a href="https://github.com/newmoon-ai/repo2env/blob/main/README.zh-CN.md">中文文档与架构图</a> &nbsp;|&nbsp; <a href="https://huggingface.co/datasets/newmoon-ai/repo2env">Hugging Face</a> &nbsp;|&nbsp; <a href="https://www.modelscope.cn/datasets/newmoonai/repo2env">ModelScope</a></sub></p>
+<p align="center"><sub><a href="https://github.com/newmoon-ai/repo2env">Repository (English)</a> &nbsp;|&nbsp; <a href="https://github.com/newmoon-ai/repo2env/blob/main/README.zh-CN.md">中文文档与架构图</a> &nbsp;|&nbsp; <a href="https://huggingface.co/datasets/newmoon-ai/repo2env">Hugging Face</a> &nbsp;|&nbsp; <a href="https://www.modelscope.cn/datasets/newmoonai/repo2env-1k">ModelScope</a></sub></p>
 
 ---
 
